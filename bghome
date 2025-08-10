@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My WAP Site</title>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #000;
+      padding: 10px;
+      font-size: 14px;
+    }
+    a {
+      color: blue;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Selamat Datang di Situs WAP Saya</h1>
+  <p>Ini adalah halaman WAP sederhana tanpa iklan.</p>
+  <ul>
+    <li><a href="#">Halaman 1</a></li>
+    <li><a href="#">Halaman 2</a></li>
+  </ul>
+</body>
+</html>
